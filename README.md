@@ -25,11 +25,11 @@ Riju Music operates as a publisher-controlled system. Artists don't self-publish
 
 The marketing site is the first thing potential artists see. I went with a dark ambient aesthetic using gradient blobs, dot grids, glass-morphism cards, and edge glow dividers. The goal was to feel premium without being flashy.
 
-![Hero Section](screenshots/01-hero.png)
+![Hero Section](screenshots/01-hero.webp)
 
 The hero section uses a full-bleed studio photograph with the tagline that sets the tone for the brand. Below it, the About and How It Works sections continue the dark theme with subtle layered effects.
 
-![About Section](screenshots/02-about.png)
+![About Section](screenshots/02-about.webp)
 
 ---
 
@@ -37,11 +37,11 @@ The hero section uses a full-bleed studio photograph with the tagline that sets 
 
 Login and registration follow the same visual language. Full-bleed background image with a frosted glass card overlay (backdrop-blur-2xl). No sidebar panels, no clutter. Just the form.
 
-![Login](screenshots/03-login.png)
+![Login](screenshots/03-login.webp)
 
 Registration supports two account types (Writer and Publisher) and dynamically adjusts labels based on your selection. Writers see "Residential Address", publishers see "Business Address". There's also a password strength indicator with real-time validation.
 
-![Register](screenshots/04-register.png)
+![Register](screenshots/04-register.webp)
 
 ---
 
